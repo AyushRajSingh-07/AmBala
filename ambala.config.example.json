@@ -1,0 +1,28 @@
+{
+  "$comment": "Example AmBala configuration file. Contains NO real API keys, tokens, or secrets. Enter secrets inside AmBala -> Settings so they are encrypted via Windows DPAPI (Electron safeStorage).",
+  "aiProvider": "openai",
+  "aiModel": "gpt-4.1-mini",
+  "aiBaseUrl": "",
+  "searchProvider": "duckduckgo",
+  "voiceMode": "auto",
+  "voiceLanguage": "en-US",
+  "allowedFolders": [],
+  "toolPermissions": {
+    "web_search": true,
+    "open_app": true,
+    "draft_email": true,
+    "send_email": false,
+    "list_files": true,
+    "read_file": true,
+    "write_file": false,
+    "delete_file": false,
+    "app_control": true,
+    "browser_navigate": true
+  },
+  "emailOAuth": {
+    "provider": "google",
+    "clientId": "YOUR_OAUTH_CLIENT_ID_HERE",
+    "redirectPort": 45821
+  },
+  "systemPromptExtra": ""
+}

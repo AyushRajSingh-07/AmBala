@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+.env
+.env.*
+ambala-secrets.json
+ambala-settings.json
+ambala-drafts.json
